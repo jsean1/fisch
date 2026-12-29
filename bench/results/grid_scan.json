@@ -1,0 +1,15 @@
+{
+  "description": "Same-session output + aggregate timing comparison over a fixed 1333-point grid around Moosewood docks/water/land (x 282..402 step 4, z 186..354 step 4).",
+  "total_points": 1333,
+  "counts": {
+    "open_below": 761,
+    "covered_below": 64,
+    "close": 61,
+    "none": 447
+  },
+  "same_output": true,
+  "output_diffs": 0,
+  "baseline_aggregate_ms": 1052.4,
+  "optimized_aggregate_ms": 371.5,
+  "aggregate_speedup": 2.83
+}

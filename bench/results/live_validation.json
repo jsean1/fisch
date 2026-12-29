@@ -1,0 +1,41 @@
+{
+  "description": "Live validation of auto_bobber.lua (optimized build) in Fisch, PlaceId 16732694052. Character at Moosewood dock (318.61, 133.76, 219.06) for dock tests.",
+  "dock_covered_below": {
+    "attempts": 3,
+    "state6_reached": 3,
+    "body_xz": [318.61, 219.06],
+    "bobber_final": [
+      {"x": 318.61, "y": 126.58, "z": 219.06},
+      {"x": 318.61, "y": 126.59, "z": 219.06},
+      {"x": 318.61, "y": 126.58, "z": 219.06}
+    ],
+    "same_xz_as_body": true,
+    "look_delta": 0,
+    "detect_ms": [0.287, 0.354, 0.358],
+    "state5_ms_from_cast_start": [279.7, 247.3, 270.6],
+    "state6_ms_from_cast_start": [407.9, 343.1, 403.8],
+    "note": "Ray from above hits the solid dock deck (BeakBillDockZones.Part, y=131) before the water zone surface (y=126.79); the detector still accepts it as covered water and drops the bobber directly below the body under the dock."
+  },
+  "shore_close": {
+    "attempts": 1,
+    "body": {"x": 357.5, "y": 133.62, "z": 237.4},
+    "target": {"x": 355.07, "y": 126.69, "z": 238.0, "mode": "close", "offset": 2.5},
+    "bobber_final": {"x": 355.07, "y": 126.58, "z": 238.0},
+    "state6_reached": 1,
+    "state6_ms_from_cast_start": 341.8,
+    "detect_ms": 0.506
+  },
+  "dry_land_fallback": {
+    "attempts": 1,
+    "body": {"x": 370.0, "y": 134.87, "z": 237.4},
+    "cast_result": true,
+    "stats_delta": {"casts": 1, "noWater": 1, "placedBelow": 0, "placedClose": 0},
+    "bobber_left_to_normal_cast": true,
+    "normal_cast_landing": {"x": 370.92, "y": 132.38, "z": 256.06},
+    "note": "Script detected no water below/close, did not write the bobber CFrame, and the game's normal cast landed on land."
+  },
+  "server_behavior_probe": {
+    "under_land_attempt": {"body_near": [370.0, 237.4], "target": [370.0, 128.2, 237.4], "server_result": "reset to state 2/3"},
+    "valid_covered_dock": "accepted, state 5 -> 6"
+  }
+}
